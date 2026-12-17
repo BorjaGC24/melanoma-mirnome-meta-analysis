@@ -1,7 +1,3 @@
-# Melanoma miRNome meta-Analysis
-
-Code, metadata, and processed summary outputs supporting the manuscript:
-
 > **"Meta-analysis of the melanoma miRNome identifies consensus signatures of malignant transformation and tumor ulceration regulating metabolic plasticity and stress resistance"**
 >
 > *Repository archive (Zenodo):* `https://doi.org/[Zenodo DOI]`  

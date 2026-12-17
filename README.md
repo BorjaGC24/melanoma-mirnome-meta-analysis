@@ -5,7 +5,7 @@
 
 ---
 
-## 1. Repository Structure
+## 1. Repository structure
 
 ```text
 ├── README.md

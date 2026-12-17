@@ -1,6 +1,6 @@
 > **"Meta-analysis of the melanoma miRNome identifies consensus signatures of malignant transformation and tumor ulceration regulating metabolic plasticity and stress resistance"**
 >
-> *Repository archive (Zenodo):* `[10.5281/zenodo.25330682]`  
+> *Repository archive (Zenodo):* [`[10.5281/zenodo.25330682]`  ](https://zenodo.org/records/25330682)
 > *Source code (GitHub):* `[GitHub Repository URL]`
 
 ---
